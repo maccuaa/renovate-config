@@ -8,7 +8,7 @@ A collection of Renovate presets designed to streamline dependency management wi
 
 **Filename:** `default.json`
 
-The standard configuration. Includes `best-practices`, `:automergeAll`, and OSV vulnerability alerts.
+The standard configuration. Includes `best-practices`, `:automergeAll`, and OSV vulnerability alerts. Updates to Bun (`bun`, `@types/bun`, `bun-types` and the `oven/bun` image) are grouped into one PR, which waits 3 days after a release.
 
 **Usage:**
 
